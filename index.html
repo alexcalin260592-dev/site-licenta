@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asistență licență & disertație | Alex Călin</title>
+  <meta name="description" content="Asistență academică rapidă: structură, bibliografie, citare, editare și formatare. Prețuri corecte." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav">
+      <nav class="menu">
+        <a href="#servicii">Servicii</a>
+        <a href="#pret">Pachete</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Asistență academică rapidă, la prețuri corecte</h1>
+      <p class="lead">
+        Te ajut cu structură, bibliografie, citare, corectură și formatare pentru licență și disertație.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn" href="#contact">Cere ofertă</a>
+        <a class="btn ghost" href="#servicii">Vezi serviciile</a>
+      </div>
+
+      <p class="disclaimer">
+        *Serviciu educațional: ghidare/editare pe baza materialelor tale. Nu ofer lucrări pentru predare ca fiind ale altcuiva.
+      </p>
+    </section>
+
+    <section id="servicii" class="section">
+      <h2>Servicii</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Structură & plan</h3>
+          <p>Capitole, obiective, roadmap și organizare pe deadline.</p>
+        </div>
+        <div class="card">
+          <h3>Bibliografie & citare</h3>
+          <p>Surse academice + citare APA/MLA/ISO, Zotero/Mendeley.</p>
+        </div>
+        <div class="card">
+          <h3>Editare & formatare</h3>
+          <p>Corectură, coerență, Word/Docs (cuprins, tabele, figuri).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pret" class="section">
+      <h2>Pachete</h2>
+      <p class="muted">Prețurile sunt orientative — depind de volum și deadline.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Start</h3>
+       <p class="price">800 lei</p>
+          <ul>
+            <li>Plan + structură</li>
+            <li>1 revizie</li>
+          </ul>
+        </div>
+
+        <div class="card best">
+          <h3>Standard</h3>
+         <p class="price">1000 lei</p>
+          <ul>
+            <li>Editare pe capitole</li>
+            <li>Bibliografie & citare</li>
+            <li>2–3 revizii</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Premium</h3>
+          <p class="price">1200 lei</p>
+          <ul>
+            <li>Tot din Standard</li>
+            <li>Formatare completă</li>
+            <li>Suport prezentare</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p class="muted">Completează și se deschide emailul cu mesaj precompletat.</p>
+
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Date</h3>
+          <p><strong>Email:</strong> <a href="mailto:alex_calin26@yahoo.com">alex_calin26@yahoo.com</a></p>
+          <p><strong>Program:</strong> L–V 10:00–18:00</p>
+        </div>
+
+        <form class="card" id="contactForm">
+          <label>Nume
+            <input name="name" required placeholder="Numele tău" />
+          </label>
+
+          <label>Email
+            <input type="email" name="email" required placeholder="nume@email.com" />
+          </label>
+
+          <label>Tip lucrare
+            <select name="type" required>
+              <option value="">Alege…</option>
+              <option>Licență</option>
+              <option>Disertație</option>
+              <option>Proiect / referat</option>
+            </select>
+          </label>
+
+          <label>Domeniu / temă
+            <input name="topic" required placeholder="Ex: Management, IT, Psihologie…" />
+          </label>
+
+          <label>Deadline
+            <input name="deadline" placeholder="Ex: 15 martie" />
+          </label>
+
+          <label>Mesaj
+            <textarea name="message" rows="4" required placeholder="Cu ce ai nevoie de ajutor? Ce ai deja făcut?"></textarea>
+          </label>
+
+          <button class="btn full" type="submit">Trimite</button>
+          <p class="small" id="formNote"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year">
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
